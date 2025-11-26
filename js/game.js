@@ -358,14 +358,12 @@ export class Game {
             // Aplicar velocidad del nuevo nivel
             this.setBallSpeedForLevel();
 
-            // Regenerar ladrillos y reset posiciones (velocidad se mantiene)
             this.bricks.resetBricks();
 
             this.ball.x = this.canvas.width / 2;
             this.ball.y = this.canvas.height - 30;
             this.paddle.paddleX = (this.canvas.width - this.paddle.paddleWidth) / 2;
 
-            // notificar nivel (puedes cambiar por overlay si quieres)
             alert(`Nivel ${this.level}`);
         }
 
@@ -390,13 +388,12 @@ export class Game {
     const user = users.find(u => u.email === email);
     if (!user) return;
 
-    // Nivel alcanzado = el nivel actual MENOS 1 si perdiste el nivel
     const nivelAlcanzado = this.bricks.allDestroyed() ? this.level : this.level - 1;
 
     const partida = {
         fecha: new Date().toLocaleString(),
         puntuacion: this.score,
-        nivel: nivelAlcanzado < 1 ? 1 : nivelAlcanzado // Nunca guardar 0 o negativo
+        nivel: nivelAlcanzado < 1 ? 1 : nivelAlcanzado 
     };
 
     user.partidas.push(partida);
@@ -409,3 +406,4 @@ export class Game {
     localStorage.setItem("users", JSON.stringify(users));
 }
 }
+
