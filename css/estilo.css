@@ -1,0 +1,93 @@
+body{
+    background-color: #000000;
+}
+
+.juego-bg {
+    background: #0d1117;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.game-container {
+    width: 100%;
+    max-width: 500px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.titulo-juego {
+    color: white;
+    margin-bottom: 10px;
+    font-size: 28px;
+    letter-spacing: 2px;
+}
+
+#gameCanvas {
+    border: 4px solid #fff;
+    border-bottom: transparent;
+    background: #0831a2;
+    display: block;
+    margin: 0 auto;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.75);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hidden {
+    display: none;
+}
+
+.overlay-box {
+    background: #1a1a1a;
+    padding: 25px 40px;
+    border-radius: 10px;
+    text-align: center;
+    border: 2px solid #fff;
+}
+
+.overlay-box h2 {
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.overlay-box p {
+    color: #ccc;
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+.btn {
+    background: #ff3b3b;
+    border: none;
+    padding: 12px 20px;
+    font-size: 18px;
+    width: 200px;
+    margin: 10px auto;
+    display: block;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    background: #ff6b6b;
+}
+
+.btn-sec {
+    background: #1486ff;
+}
+
+.btn-sec:hover {
+    background: #63afff;
+}

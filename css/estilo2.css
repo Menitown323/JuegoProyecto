@@ -1,0 +1,120 @@
+
+:root {
+    --bg: #0d1117;
+    --card: #161b22;
+    --text: #ffffff;
+    --btn-green: #238636;
+    --btn-green-dark: #1a6a2b;
+    --btn-red: #d62828;
+    --table-header: #1f2933;
+    --table-border: #2d333b;
+
+    --radius: 10px;
+    --shadow: 0 0 15px rgba(0,0,0,0.6);
+}
+
+/* ======== ESTILO GLOBAL ======== */
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: Arial, Helvetica, sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 40px 0;
+    min-height: 100vh;
+}
+
+.card, .contenedor {
+    background: var(--card);
+    padding: 30px;
+    width: 350px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+input {
+    width: 90%;
+    margin: 10px 0;
+    padding: 12px;
+
+    border-radius: 6px;
+    border: none;
+    outline: none;
+
+    background: #0f141a;
+    color: var(--text);
+}
+
+.btn {
+    background: var(--btn-green);
+    color: white;
+
+    padding: 12px;
+    width: 100%;
+
+    border: none;
+    border-radius: 6px;
+
+    margin-top: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    background: var(--btn-green-dark);
+}
+
+.btn.red {
+    background: var(--btn-red);
+}
+
+.btn.red:hover {
+    background: #b02020;
+}
+
+
+.big-card {
+    width: 700px;
+    padding: 30px;
+}
+
+.tabla-contenedor {
+    width: 100%;
+    overflow-x: auto;
+    margin: 20px 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table th, table td {
+    border: 1px solid #2d333b;
+    padding: 10px;
+    text-align: center;
+}
+
+table th {
+    background: #21262d;
+    color: #fff;
+    font-weight: bold;
+}
+
+table tr:nth-child(even) {
+    background: #161b22;
+}
+
+.contenedor {
+    width: 430px;
+}

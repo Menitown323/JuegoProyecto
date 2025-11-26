@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego Arkanoid</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body class="juego-bg">
+
+    <div class="game-container">
+
+        <h1 class="titulo-juego">Arkanoid</h1>
+
+        <canvas id="gameCanvas"></canvas>
+        <img hidden id="bricks" src="img/SNES - Arkanoid_ Doh It Again - Miscellaneous - General Sprites.png">
+
+        <div id="gameOverScreen" class="overlay hidden">
+            <div class="overlay-box">
+                <h2 id="finalTitle">GAME OVER</h2>
+                <p id="finalScoreText"></p>
+
+                <button id="btnRestart" class="btn">Jugar de nuevo</button>
+                <button id="btnPerfil" class="btn btn-sec">Ir al perfil</button>
+            </div>
+        </div>
+
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
